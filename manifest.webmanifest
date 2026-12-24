@@ -10,7 +10,7 @@
   "background_color": "#f4f8fc",
   "theme_color": "#073b65",
   "icons": [
-    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    { "src": "icons/timon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/timon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
   ]
 }
