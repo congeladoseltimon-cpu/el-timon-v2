@@ -1,3 +1,5 @@
-// Introduce SOLO la URL del proyecto y la clave publishable/anon de Supabase.
-// Nunca uses una clave secret, service_role ni una contraseña de la base de datos.
-window.TIMON_CONFIG = { url: "", publishableKey: "" };
+// Solo clave pública de Supabase. Nunca usar claves secretas o service_role.
+window.TIMON_CONFIG = {
+  url: "https://sjudwidsiszmlmthhwim.supabase.co",
+  publishableKey: "sb_publishable_ny9-2qm2tRvsJwsVmf5CsA__59YX1rP"
+};
